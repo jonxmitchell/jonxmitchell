@@ -1,0 +1,58 @@
+{
+  "host": "jonxmitchell@github",
+  "rows": [
+    ["Uptime", "{uptime}"],
+    ["Building", "Server manager, AI support agent"],
+    ["Learning", "Linux, AWS, AI agents"],
+    null,
+    ["Downloads", "{downloads}"],
+    ["Last release", "{released}"]
+  ],
+  "stack": [
+    ["languages", [
+      ["rust", "Rust", "#F46623"],
+      ["typescript", "TypeScript", "#3B8EEA"],
+      ["javascript", "JavaScript", "#F2D13C"],
+      ["cplusplus", "C++", "#4C9BD6"],
+      ["java", "Java", "#F08A24"],
+      ["python", "Python", "#5B9BD0"],
+      ["powershell", "PowerShell", "#6A9BE8"]
+    ]],
+    ["frontend", [
+      ["react", "React", "#61DAFB"],
+      ["nextdotjs", "Next.js", "#F0F6FC"],
+      ["angular", "Angular", "#F0325A"],
+      ["tailwindcss", "Tailwind", "#38BDF8"],
+      ["shadcnui", "shadcn/ui", "#F0F6FC"],
+      ["framer", "Motion", "#B388FF"]
+    ]],
+    ["backend", [
+      ["tauri", "Tauri", "#24C8DB"],
+      ["tokio", "Tokio", "#F0F6FC"],
+      ["springboot", "Spring Boot", "#6DB33F"],
+      ["mysql", "MySQL", "#6FA3C7"],
+      ["sqlite", "SQLite", "#4DA6DB"]
+    ]],
+    ["tooling", [
+      ["vitest", "Vitest", "#8BC926"],
+      ["playwright", "Playwright", "#3FBF4A"],
+      ["githubactions", "Actions", "#4C9BFF"]
+    ]],
+    ["ai", [
+      ["claudecode", "Claude Code", "#D97757"],
+      ["codex", "Codex", "#F0F6FC"],
+      ["claude", "Claude API", "#D97757"],
+      ["ollama", "Ollama", "#F0F6FC"]
+    ]],
+    ["learning", [
+      ["linux", "Linux", "#F5C842"],
+      ["aws", "AWS", "#FF9900"]
+    ]]
+  ],
+  "projects": [
+    {"name": "Server Manager", "scene": "servers", "about": "A free Windows app that looks after servers, so the person running them doesn't have to.", "points": ["installs and updates", "backs up on a schedule", "restarts after a crash", "talks to every server at once"], "repo": "ArtisArkAscendedServerManager/ArtisArkAscendedServerManager", "uses": ["rust", "tauri", "typescript", "react", "nextdotjs", "tailwindcss", "tokio", "sqlite"]},
+    {"name": "AI Support Agent", "scene": "agent", "about": "Answers questions from published docs, and says so when it doesn't know.", "uses": ["rust", "tauri", "typescript", "nextdotjs", "sqlite"]},
+    {"name": "More Alphas", "scene": "alpha", "about": "An ArkApi C++ plugin for ARK that turns ordinary creatures into something to run from.", "repo": "Artis-Tool-Shop/ArtisMoreAlphas", "uses": ["cplusplus", "mysql", "sqlite"]},
+    {"name": "Vote Rewards", "scene": "chest", "about": "An ArkApi C++ plugin for ARK that hands out loot to players who vote.", "repo": "Artis-Tool-Shop/VoteRewards", "uses": ["cplusplus", "mysql"]}
+  ]
+}
