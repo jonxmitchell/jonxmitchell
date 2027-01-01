@@ -3,7 +3,7 @@
 <p>
 <picture>
   <source media="(max-width: 1011px)" srcset="./assets/terminal-small.svg">
-  <img src="./assets/terminal.svg" width="100%" alt="Uptime: 7 years, 5 months. Building: Server manager, AI support agent. Learning: Linux, AWS, AI agents. Downloads: 5,544. Last release: 26 December 2026.">
+  <img src="./assets/terminal.svg" width="100%" alt="Uptime: 7 years, 5 months. Building: Server manager, AI support agent. Learning: Linux, AWS, AI agents. Downloads: 5,551. Last release: 26 December 2026.">
 </picture>
 </p>
 
@@ -25,7 +25,7 @@
 <p>
 <picture>
   <source media="(max-width: 1011px)" srcset="./assets/island-small.svg">
-  <img src="./assets/island.svg" width="100%" alt="An island built from 4,110 contributions in the last year, one block per day. Today is in the middle, a year ago is on the shore, and taller blocks are busier days.">
+  <img src="./assets/island.svg" width="100%" alt="An island built from 4,129 contributions in the last year, one block per day. Today is in the middle, a year ago is on the shore, and taller blocks are busier days.">
 </picture>
 </p>
 
